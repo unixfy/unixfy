@@ -52,10 +52,10 @@
 ### ☑ My Todoist stats
 
 <!-- TODO-IST:START -->
-🏆  **60,029** Karma Points           
+🏆  **60,031** Karma Points           
 🌸  Completed **0** tasks today           
-🗓  Completed **17** tasks this week           
-✅  Completed **24,058** tasks so far           
+🗓  Completed **20** tasks this week           
+✅  Completed **24,061** tasks so far           
 ⏳  Longest streak is **988** days
 <!-- TODO-IST:END -->
 
