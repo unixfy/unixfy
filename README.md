@@ -53,8 +53,8 @@
 
 <!-- TODO-IST:START -->
 🏆  **60,045** Karma Points           
-🌸  Completed **4** tasks today           
-🗓  Completed **29** tasks this week           
+🌸  Completed **0** tasks today           
+🗓  Completed **0** tasks this week           
 ✅  Completed **24,070** tasks so far           
 ⏳  Longest streak is **988** days
 <!-- TODO-IST:END -->
